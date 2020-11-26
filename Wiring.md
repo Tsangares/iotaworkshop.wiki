@@ -1,7 +1,10 @@
+# Abstract
+
+The following is how to wiring the components together. Please use [this pinout diagram](http://pi.gadgetoid.com/pinout) for reference.
+
 
 ## RFID RC522
-To connect the RC522 module to SPI use the following schematic. [Use this pinout diagram](http://pi.gadgetoid.com/pinout) for reference.
-
+To connect the RC522 module to SPI use the following schematic. 
 | Board pin name | Board pin | Physical RPi pin | RPi pin name | 
 |----------------|-----------|------------------|--------------|
 | SDA            | 1         | 24               | GPIO8, CE0   | 
