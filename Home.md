@@ -6,6 +6,10 @@ To find out what components were used in this project please view the [Bill of M
 ### Wiring
 To learn how to wiring the components together please view [the page on wiring](https://github.com/Tsangares/iotaworkshop/wiki/Wiring). 
 
+### Installation
+
+To setup your pi zero with the software you need to run Iota Workshop please view [the page on installation](https://github.com/Tsangares/iotaworkshop/wiki/Installation).
+
 ### Whitepaper
 To learn more about the context of this project and the inspiration behind it, view the [whitepaper/gist](https://gist.github.com/Tsangares/6a6521ae66a4a4c75f5c55a15242ce13).
 
