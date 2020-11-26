@@ -1,7 +1,9 @@
-# Summary
+## Summary
 
 After wiring the equipment, to setup the pi for use, I used [arch linux arm](https://archlinuxarm.org/platforms/armv6/raspberry-pi). You can download the latest version of arch arm on https://archlinuxarm.org/about/downloads, located in the row `ARMv6 Raspberry Pi`, [here is a link](http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-latest.tar.gz) but it is best to download form the website.To install this please follow the instructions on their [wiki page](https://archlinuxarm.org/platforms/armv6/raspberry-pi).
 
+
+## Setting up Arch
 Once your platform is installed you should do an update,
 
     pacman -Syu
@@ -17,6 +19,8 @@ to the file `/boot/config.txt`, after a reboot you can then install the packages
 Start with python and git,
 
     pacman -S python python-pip git
+
+## Installing packages for Iota Workshop
 
 Then you can install RPi.GPIO,
 
