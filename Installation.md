@@ -28,7 +28,7 @@ Then you can install RPi.GPIO,
 
 Now you can install the pip packages using,
 
-    sudo pip install iotaescrow servo_lock pibeep piepd rc522
+    sudo pip install iotaescrow servo_lock pibeep piepd rc522 pillow
 
 Then you can clone the repo for Iota Workshop using,
 
