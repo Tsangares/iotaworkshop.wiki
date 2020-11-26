@@ -1,7 +1,7 @@
 # Abstract
 
 The following is how to wiring the components together. Please use [this pinout diagram](http://pi.gadgetoid.com/pinout) for reference.
-
+To find out more details about the parts please view the [Bill of Materials page of the wiki](https://github.com/Tsangares/iotaworkshop/wiki/Bill-of-Materials).
 
 ## RFID RC522
 To connect the RC522 module to SPI use the following schematic. 
