@@ -17,7 +17,7 @@ To connect the RC522 module to SPI use the following schematic.
 | 3.3V           | 8         | 1,17             | 3V3          | 
 
 ## e-paper waveshare display
-
+To connect the epd using SPI using the following schematic:
 | Board pin name | Board pin | RPi pin name | 
 |----------------|-----------|--------------|
 | VCC            | 1         | 3v3          | 
@@ -30,6 +30,7 @@ To connect the RC522 module to SPI use the following schematic.
 | BUSY           | 18        | GPIO24       | 
 
 ## Servo
+To connect the servo, note that the data pin must be able to support PWM.
 | Board pin name | Board pin | RPi pin name | 
 |----------------|-----------|--------------|
 | VCC            | 2         | 5v           | 
@@ -37,6 +38,7 @@ To connect the RC522 module to SPI use the following schematic.
 | Data           | 35        | GPIO19       | 
 
 ## Buzzer
+To connect the buzzer you can use any data pin, in this case we used GPIO 12.
 | Board pin name | Board pin | RPi pin name | 
 |----------------|-----------|--------------|
 | IO             | 32        | GPIO12      | 
