@@ -6,3 +6,4 @@ For this project I used the following hardware:
  - [CYT1036 Buzzer](https://www.amazon.com/Cylewet-Electronic-Magnetic-Continuous-Arduino/dp/B01N7NHSY6/): For audio confirmation.
  - [LASSUM L Bracket](https://www.amazon.com/gp/product/B07L7PVLMK/): For a locking latch.
 
+To learn how to wiring them together please follow the schematics located [wiring section of the wiki](https://github.com/Tsangares/iotaworkshop/wiki/Wiring).
