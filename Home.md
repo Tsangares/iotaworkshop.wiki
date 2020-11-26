@@ -11,8 +11,6 @@ To learn more about the context of this project and the inspiration behind it, v
 
 ### Modules
 
-# Dependencies
-
 All of the code used in this project is encapulsated into a easy to use pip package. Many of them have command line interfaces to use the tool and they can all be imported as a module to have enable advanced usage. The following project uses these packages, each of which holds a general purpose beyond this project.
 
  - <a href="https://github.com/Tsangares/iotaescrow" target="_blank">iotaescrow</a>: A escrow implementation using IOTA.
