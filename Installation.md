@@ -35,3 +35,6 @@ Then you can clone the repo for Iota Workshop using,
     git clone git@github.com:Tsangares/iotaworkshop.git
 
 This will allow you to simply enter the directory and run `iotaworkshop.py` to have the service startup.
+
+    cd iotaworkshop
+    sudo python iotaworkshop.py
