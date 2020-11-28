@@ -1,0 +1,3 @@
+To help with using IOTA Streams this project use the following libararies from iot2tangle. The purpose of IOTA streams in this project is to store the current state of the chassis.
+ - [iot2tangle Streams Http Gateway](https://github.com/iot2tangle/Streams-http-gateway): A rust lib that offers IOTA streams through an API.
+ - [iot2tangle Keepy](https://github.com/iot2tangle/Keepy): A nodejs api that connects to the streams gateway and stores a copy of the streams in a mysql database.
