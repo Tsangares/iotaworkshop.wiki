@@ -38,3 +38,4 @@ This will allow you to simply enter the directory and run `iotaworkshop.py` to h
 
     cd iotaworkshop
     sudo python iotaworkshop.py
+
