@@ -5,7 +5,9 @@ To help with using IOTA Streams this project use the following libararies from i
 
 ## Installation
 
-In our setup we used a server on the local area network that loaded the keepy server and iota streams gateway. To learn how to install them just view their README's linked above in the dependency section. This POC is agnostic about where the keepy and streams gateway are located, when you run the `iotaworkshop.py` command you pass the keepy address and that will tell the program to store the state in IOTA streams. 
+In our setup we used a server on the local area network that loaded the keepy server and iota streams gateway. To learn how to install them just view their README's ([Streams Gateway](https://github.com/iot2tangle/Streams-http-gateway) and [Keepy](https://github.com/iot2tangle/Keepy)). 
+
+This POC is agnostic about where the keepy server and streams gateway are located, when you run the `iotaworkshop.py` command you pass the keepy address and that will tell the program to store the state in IOTA streams. 
 
     python iotaworkshop.py --keepy http://192.168.1.6:3002 --collateral 1000000 --fee 5000 --name hammer
     #Collateral set to 1MIOTA, fee set to 5KIOTA
