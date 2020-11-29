@@ -21,7 +21,9 @@ By using streams we gain the following benefits:
  - Status: Without being near the chassis, you can view from any location if someone is using the tool and for how long.
  - Tool: You can also view what the tool is in the chassis.
 
-In the IOTA Workshops full potential, there would be a room full of tools that are behind chassis. By storing this data in IOTA streams this data is valuable because a data scientist could record which tools are in demand and the average duration of usage for each tool. This would give a better market demand in certain locations and give manufacturers more information on how their tools are being used.
+In the IOTA Workshops full potential, there would be a room full of tools that are behind chassis. By storing this data in IOTA streams this data is valuable because a data scientist could record which tools are in demand and the average duration of usage for each tool. This would give a better market demand in certain locations and give manufacturers more information on how their tools are being used. 
+
+There are many other reasons why this data would be valuable to people and having it in IOTA Streams enables quick and easy access to this data. In contrast, in conventional systems, it would be in a private data silo and difficult to retrieve. IOTA Streams are an amazing way to utilize the IOTA ledger to its full potential and the [Streams Gateway](https://github.com/iot2tangle/Streams-http-gateway) and [Keepy](https://github.com/iot2tangle/Keepy) allow for it to be integrated into any project with incredible ease. 
 
 ## View the Stream Data
 
