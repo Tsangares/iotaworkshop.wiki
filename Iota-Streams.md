@@ -21,8 +21,21 @@ By using streams we gain the following benefits:
  - Status: Without being near the chassis, you can view from any location if someone is using the tool and for how long.
  - Tool: You can also view what the tool is in the chassis.
 
+In the IOTA Workshops full potential, there would be a room full of tools that are behind chassis. By storing this data in IOTA streams this data is valuable because a data scientist could record which tools are in demand and the average duration of usage for each tool. This would give a better market demand in certain locations and give manufacturers more information on how their tools are being used.
+
+## View the Stream Data
+
 You can view this POC's current state at the webpage: https://iotaworkshop.gradstudent.me/states
 
 The channel for this POC is `0538eddf3842a62cc48f58d706245e3b987896de454da36576d81e32af62d90b0000000000000000:da3d2e69622ed8f730f2ddaa`
 
-In the IOTA Workshops full potential, there would be a room full of tools that are behind chassis. By storing this data in IOTA streams this data is valuable because a data scientist could record which tools are in demand and the average duration of usage for each tool. This would give a better market demand in certain locations and give manufacturers more information on how their tools are being used.
+
+The data we store from the escrow using streams include:
+ - `tool`: The name of the tool
+ - `collateral`: The refundable collateral cost
+ - `fee`: The non-refundable fee
+ - `available`: Availability of the tool (if the tool is being used)
+ - `verification`: The verification condition that is required for a refund of collateral
+ - `esrow_address`: The escrow address
+ - `deposit_address`: The deposit address
+ - `status`: A string that represents the current status of the chassis
