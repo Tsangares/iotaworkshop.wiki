@@ -6,6 +6,10 @@ To find out what components were used in this project please view the [Bill of M
 ### Wiring
 To learn how to wiring the components together please view [the page on wiring](https://github.com/Tsangares/iotaworkshop/wiki/Wiring). 
 
+### IOTA Streams
+
+To view how to install, how we use and the benefits of IOTA Streams please view the [IOTA Streams wiki page](https://github.com/Tsangares/iotaworkshop/wiki/Iota-Streams).
+
 ### Installation
 
 To setup your pi zero with the software you need to run Iota Workshop please view [the page on installation](https://github.com/Tsangares/iotaworkshop/wiki/Installation).
