@@ -17,7 +17,7 @@ If this option is not passed, the program will still run without saving its stat
 ## Benefits of Streams
 
 By using streams we gain the following benefits:
- - Transparency: Anyone can audit the transactions to see if the chassis is acting unfairly and taking more fee than they should.
+ - Transparency: Anyone can audit the immutable transactions to see if the chassis is acting unfairly and taking more fee than they should. This prevents any type of corruption because it is maximizing accountability for the escrow to perform its contract.
  - Status: Without being near the chassis, you can view from any location if someone is using the tool and for how long.
  - Tool: You can also view what the tool is in the chassis.
 
