@@ -39,3 +39,7 @@ This will allow you to simply enter the directory and run `iotaworkshop.py` to h
     cd iotaworkshop
     sudo python iotaworkshop.py
 
+## IOTA Streams
+
+This project can utilize IOTA Streams to keep an immutable log of the state of the escrow, the current collateral, fees, the tools name and availability. To view more details on how to implement IOTA Streams and the benefits view [the wiki page on IOTA Streams](https://github.com/Tsangares/iotaworkshop/wiki/Iota-Streams).
+
