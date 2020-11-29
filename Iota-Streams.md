@@ -19,9 +19,9 @@ If this option is not passed, the program will still run without saving its stat
 ## Benefits of Streams
 
 By using streams we gain the following benefits:
- - Transparency: Anyone can audit the immutable transactions to see if the chassis is acting unfairly and taking more fee than they should. This prevents any type of corruption because it is maximizing accountability for the escrow to perform its contract.
- - Status: Without being near the chassis, you can view from any location if someone is using the tool and for how long.
- - Tool: You can also view what the tool is in the chassis.
+ - **Transparency**: Anyone can audit the immutable transactions to see if the chassis is acting unfairly and taking more fee than they should. This prevents any type of corruption because it is maximizing accountability for the escrow to perform its contract.
+ - **Status**: Without being near the chassis, you can view from any location if someone is using the tool and for how long.
+ - **Tool Identity**: You can also view what the tool is in the chassis.
 
 In the IOTA Workshops full potential, there would be a room full of tools that are behind chassis. By storing this data in IOTA streams this data is valuable because a data scientist could record which tools are in demand and the average duration of usage for each tool. This would give a better market demand in certain locations and give manufacturers more information on how their tools are being used. 
 
